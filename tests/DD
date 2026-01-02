@@ -1,0 +1,10 @@
+const{test, expect} = require('@playwright/test');
+const{LoginPag} = require('../pageobjects/LoginPage');
+const testdata = require('../utils/test-base.js');
+
+for(const data of testdate){
+    test('logintest for ${data.username}',async ({page}) =>{
+        
+    })
+
+}
